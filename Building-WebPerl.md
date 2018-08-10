@@ -1,0 +1,1 @@
+Supplemental notes on building WebPerl.
