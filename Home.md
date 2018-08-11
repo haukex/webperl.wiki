@@ -1,1 +1,1 @@
-Welcome to the WebPerl wiki!
+Welcome to the Wonderful World of the WebPerl Wiki!
