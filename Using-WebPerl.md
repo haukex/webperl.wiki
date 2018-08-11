@@ -1,1 +1,1 @@
-Supplemental nodes on using WebPerl.
+Supplemental notes on using WebPerl can go here.
