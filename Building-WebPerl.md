@@ -1,1 +1,1 @@
-Supplemental notes on building WebPerl.
+Supplemental notes on building WebPerl can go here.
