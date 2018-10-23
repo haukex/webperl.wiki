@@ -1,4 +1,4 @@
-Welcome to the Wonderful World of the WebPerl Wiki! 🕸️🐪
+Welcome to the Wonderful World of the WebPerl Wiki!
 
 - [Frequently Asked Questions](FAQ)
 - [Supplemental notes on using WebPerl](Using-WebPerl)
